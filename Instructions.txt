@@ -1,0 +1,3 @@
+lets poc a sample windows automation with PYWinAuto.
+The automation should open a windows app. and send some clicks on it.
+create a plan and save as 1_automation_plan.md.
